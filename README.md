@@ -74,6 +74,7 @@ Le [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) est un proto
 - [OpenMCP](https://github.com/wegotdocs/open-mcp) 📇 🏠 🍎 🪟 🐧 - Transformez une API web en serveur MCP en 10 secondes.
 - [VeriTeknik/pluggedin-mcp-proxy](https://github.com/VeriTeknik/pluggedin-mcp-proxy) 📇 🏠 - Un serveur proxy complet qui combine plusieurs serveurs MCP.
 - [MetaMCP](https://github.com/metatool-ai/metatool-app) 📇 ☁️ 🏠 🍎 🪟 🐧 - MetaMCP est le middleware MCP unifié qui gère vos connexions MCP.
+- [ultramcp/ultra-plugins](https://github.com/ultramcp/ultra-plugins) ☁️ - MCP distant (https://www.ultramcp.com/mcp) qui connecte les clients IA à l'espace de travail Ultra d'une équipe : connaissances partagées, skills et cartes de travail, avec les permissions existantes de l'utilisateur.
 
 ## 🎨 Art et Culture
 
