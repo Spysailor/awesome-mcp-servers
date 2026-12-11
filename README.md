@@ -83,6 +83,7 @@ Le [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) est un proto
 - [r-huijts/rijksmuseum-mcp](https://github.com/r-huijts/rijksmuseum-mcp) 📇 ☁️ - Intégration de l'API du Rijksmuseum pour les œuvres d'art.
 - [r-huijts/oorlogsbronnen-mcp](https://github.com/r-huijts/oorlogsbronnen-mcp) 📇 ☁️ - Intégration de l'API Oorlogsbronnen (Sources de guerre).
 - [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) 🐍 - Intégration de serveur MCP pour DaVinci Resolve.
+- [Vidmoat](https://developer.vidmoat.com/developer/docs/mcp) 🎖️ ☁️ - Éditeur vidéo IA hébergé avec un serveur MCP distant : importer des médias, monter une vraie timeline multipiste, prévisualiser et exporter des MP4. OAuth ou clé API.
 - [yuna0x0/anilist-mcp](https://github.com/yuna0x0/anilist-mcp) 📇 ☁️ - Un serveur MCP intégrant l'API AniList pour les informations sur les animes et mangas.
 - [diivi/aseprite-mcp](https://github.com/diivi/aseprite-mcp) 🐍 🏠 - Serveur MCP utilisant l'API Aseprite pour créer de l'art pixel.
 
