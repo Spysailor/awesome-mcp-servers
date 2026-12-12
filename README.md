@@ -178,7 +178,7 @@ Le [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) est un proto
 
 ## ⚡ Énergie et Data Centers
 
-- [azmartone67/dchub-mcp-server](https://github.com/azmartone67/dchub-mcp-server) 📇 ☁️ - DC Hub is the live data layer for data-center site selection. Its Data Center Power Index (DCPI) is a daily score of where data centers can get grid power, across 300+ markets. Remote MCP: https://dchub.cloud/mcp (94 tools, free to start).
+- [azmartone671/dchub-mcp-server](https://gitlab.com/azmartone671/dchub-mcp-server) 📇 ☁️ - DC Hub is the live data layer for data-center site selection. Its Data Center Power Index (DCPI) is a daily score of where data centers can get grid power, across 300+ markets. Remote MCP: https://dchub.cloud/mcp (94 tools, free to start).
 
 ## 🎯 Marketing
 
