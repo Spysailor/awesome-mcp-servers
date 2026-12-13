@@ -182,6 +182,7 @@ Le [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) est un proto
 
 ## 🎯 Marketing
 
+- [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) 🎖️ 📇 ☁️ - Reliez votre agent IA via OAuth pour surveiller les publications et commentaires, programmer le contenu LinkedIn validé, qualifier les prospects et suivre les opportunités jusqu’à la signature.
 - [nowork-studio/NotFair](https://github.com/nowork-studio/NotFair) ☁️ - Skills Claude Code open-source pour le SEO, le GEO, Google Ads et Meta Ads. Se connecte aux données en direct via le Google Ads MCP, Meta Ads MCP, Google Search Console MCP, et Google Analytics (GA4) MCP.
 
 ## 📊 Monitoring
