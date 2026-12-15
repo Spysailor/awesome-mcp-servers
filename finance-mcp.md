@@ -16,6 +16,7 @@ Liste des serveurs MCP dédiés à la finance et aux technologies financières.
 - [mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) 📇 ☁️ - Services pour 30+ réseaux EVM.
 - [mcpdotdirect/starknet-mcp-server](https://github.com/mcpdotdirect/starknet-mcp-server) 📇 ☁️ - Intégration blockchain Starknet.
 - [janswist/mcp-dexscreener](https://github.com/janswist/mcp-dexscreener) 📇 ☁️ - Prix de marché on-chain via Dexscreener.
+- [ij8055563-wq/Autocat-mec](https://github.com/ij8055563-wq/Autocat-mec) 🏠 - Données de risque des tokens Solana en lecture seule : score RugCheck et avis de risque, autorités mint et freeze, LP verrouillée, plus gros détenteur, frais de transfert Token-2022, prix et liquidité ; sans portefeuille ni clé API.
 
 ## Plateformes de Trading
 
