@@ -18,6 +18,7 @@ Cette liste répertorie les serveurs MCP dédiés à la recherche et l'extractio
 - [andybrandt/mcp-simple-pubmed](https://github.com/andybrandt/mcp-simple-pubmed) - 🐍 ☁️ MCP pour rechercher des articles PubMed.
 - [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) ☁️ 🐍 - Recherche ArXiv.
 - [genomoncology/biomcp](https://github.com/genomoncology/biomcp) 🐍 ☁️ - Recherche biomédicale.
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp) ☁️ - Serveur MCP distant Streamable HTTP sans authentification (`https://healthvietnam.com/mcp`) offrant 5 outils cliniques en lecture seule, un graphe de connaissances médicales et 37 calculateurs sans état.
 
 ## Actualités et Médias
 
