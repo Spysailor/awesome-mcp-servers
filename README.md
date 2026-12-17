@@ -182,6 +182,7 @@ Le [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) est un proto
 
 ## 🎯 Marketing
 
+- [Leadsets MCP](https://www.leadsets.ai/docs/mcp) 🎖️ ☁️ - Serveur MCP distant et officiel de Leadsets pour rechercher des personnes et entreprises B2B, enrichir des contacts avec un e-mail professionnel vérifié, vérifier des e-mails et lire des sites d'entreprises et des offres d'emploi. Authentification par OAuth ou clé API.
 - [nowork-studio/NotFair](https://github.com/nowork-studio/NotFair) ☁️ - Skills Claude Code open-source pour le SEO, le GEO, Google Ads et Meta Ads. Se connecte aux données en direct via le Google Ads MCP, Meta Ads MCP, Google Search Console MCP, et Google Analytics (GA4) MCP.
 
 ## 📊 Monitoring
