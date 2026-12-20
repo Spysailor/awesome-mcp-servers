@@ -183,6 +183,7 @@ Le [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) est un proto
 ## 🎯 Marketing
 
 - [nowork-studio/NotFair](https://github.com/nowork-studio/NotFair) ☁️ - Skills Claude Code open-source pour le SEO, le GEO, Google Ads et Meta Ads. Se connecte aux données en direct via le Google Ads MCP, Meta Ads MCP, Google Search Console MCP, et Google Analytics (GA4) MCP.
+- [LinkedCamp MCP](https://docs.linkedcamp.com/mcp/overview) 🎖️ ☁️ - Serveur MCP distant et officiel de LinkedCamp pour la prospection LinkedIn et e-mail : créer des campagnes et des séquences, gérer les leads, trier la boîte de réception unifiée et consulter les rapports. Authentification par OAuth 2.1 ou clé API.
 
 ## 📊 Monitoring
 
