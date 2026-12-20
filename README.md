@@ -108,6 +108,8 @@ Le [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) est un proto
 
 ## ☁️ Plateformes Cloud
 
+- [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) ☁️ - Free model, pricing and documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separate and prepaid.
+
 - [alexbakers/mcp-ipfs](https://github.com/alexbakers/mcp-ipfs) 📇 ☁️ - Téléchargement et manipulation du stockage IPFS.
 - [VmLia/books-mcp-server](https://github.com/VmLia/books-mcp-server) 📇 ☁️ - Un serveur MCP utilisé pour interroger des livres.
 - [alexei-led/aws-mcp-server](https://github.com/alexei-led/aws-mcp-server) 🐍 ☁️ - Un serveur léger mais puissant pour les commandes AWS CLI.
