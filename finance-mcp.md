@@ -34,6 +34,7 @@ Liste des serveurs MCP dédiés à la finance et aux technologies financières.
 - [laukikk/alpaca-mcp](https://github.com/laukikk/alpaca-mcp) 🐍 ☁️ - API de trading Alpaca.
 - [longportapp/openapi](https://github.com/longportapp/openapi/tree/main/mcp) - 🐍 ☁️ - LongPort OpenAPI pour données boursières.
 - [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) 🐍 ☁️ - Accès à Yahoo Finance.
+- [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server) 🐍 🏠 - Compare les résultats de backtests et retrouve les paramètres et les frais retenus pour chaque simulation.
 - [pwh-pwh/coin-mcp-server](https://github.com/pwh-pwh/coin-mcp-server) 🐍 ☁️ - API Bitget pour prix cryptos.
 - [QuantGeekDev/coincap-mcp](https://github.com/QuantGeekDev/coincap-mcp) 📇 ☁️ - Données de marché crypto via CoinCap.
 - [SaintDoresh/Crypto-Trader-MCP-ClaudeDesktop](https://github.com/SaintDoresh/Crypto-Trader-MCP-ClaudeDesktop.git) 🐍 ☁️ - Données de marché crypto via CoinGecko.
