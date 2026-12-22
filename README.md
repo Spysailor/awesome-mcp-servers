@@ -186,6 +186,7 @@ Le [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) est un proto
 
 ## 📊 Monitoring
 
+- [neomundi-io/neomundi-measurement-mcp](https://github.com/neomundi-io/neomundi-measurement-mcp) 🏠 - Serveur MCP local pour mesurer des réponses IA et récupérer les observations structurées via l’API NeoMundi.
 - [seifip/kilobat-cli](https://github.com/seifip/kilobat-cli) 🏠 🍎 - Serveur MCP local pour diagnostiquer les connexions et observer le réseau sur macOS.
 
 ## Frameworks
