@@ -182,6 +182,7 @@ Le [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) est un proto
 
 ## 🎯 Marketing
 
+- [Eventtia/connect-mcp-server](https://github.com/Eventtia/connect-mcp-server) 🎖️ ☁️ - Serveur MCP distant officiel pour gérer les événements, les participants, les inscriptions, les programmes, les enregistrements sur place et les paiements sur Eventtia.
 - [nowork-studio/NotFair](https://github.com/nowork-studio/NotFair) ☁️ - Skills Claude Code open-source pour le SEO, le GEO, Google Ads et Meta Ads. Se connecte aux données en direct via le Google Ads MCP, Meta Ads MCP, Google Search Console MCP, et Google Analytics (GA4) MCP.
 
 ## 📊 Monitoring
