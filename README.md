@@ -188,6 +188,10 @@ Le [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) est un proto
 
 - [seifip/kilobat-cli](https://github.com/seifip/kilobat-cli) 🏠 🍎 - Serveur MCP local pour diagnostiquer les connexions et observer le réseau sur macOS.
 
+## 🔎 Recherche et Extraction de Données
+
+- [robertkeus/altworthy-mcp](https://github.com/robertkeus/altworthy-mcp) 🎖️ ☁️ - Trouver des alternatives aux applications des géants du numérique et comparer leurs propriétaires, leurs tarifs et leurs licences à partir de sources datées.
+
 ## Frameworks
 
 Voir la [liste complète des frameworks pour développer des serveurs MCP](frameworks-mcp.md).
