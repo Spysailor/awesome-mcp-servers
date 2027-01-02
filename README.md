@@ -133,6 +133,7 @@ Le [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) est un proto
 
 - [pydantic/pydantic-ai/mcp-run-python](https://github.com/pydantic/pydantic-ai/tree/main/mcp-run-python) 🐍🏠- Exécutez du code Python dans un environnement sécurisé.
 - [yepcode/mcp-server-js](https://github.com/yepcode/mcp-server-js) 🎖️ 📇 ☁️ - Exécutez n'importe quel code généré par LLM.
+- [SweetKenneth/agentfirmware-mcp](https://github.com/SweetKenneth/agentfirmware-mcp) 📇 ☁️ - Outils à usage unique pour les agents IA : calculs exacts, dates, listes et texte, avec un reçu pour chaque exécution.
 
 ## 🤖 Agents de Codage
 
